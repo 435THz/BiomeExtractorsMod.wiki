@@ -1,1 +1,0 @@
-BiomeExtractorsMod is made by MistressNebula aka 435THz. Sprites are from Levviata and "Machinery".
