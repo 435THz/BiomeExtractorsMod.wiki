@@ -1,5 +1,5 @@
 **Biome Extractors Mod wiki**
-* Home
+* [Home](https://github.com/435THz/BiomeExtractorsMod/wiki)
 * Machines
 * Configs
 * Compatibility
