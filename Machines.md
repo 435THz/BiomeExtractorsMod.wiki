@@ -1,10 +1,10 @@
 7 tiers of Biome Extractors exist, each one faster and able to extract more types of materials than the last.  
-Their stats are listed below, but can be edited in the Mod Configuration menu.
+Every machine comes pre-configured with the stats listed below, but they can be tweaked in the Mod Configuration menu. See the Config page for more informations.
 
 ### Biome Extractor
 ![BiomeExtractorTileBasic](https://github.com/435THz/BiomeExtractorsMod/assets/48797892/45bbcde4-4a25-47cb-82f2-e2e16e0bc972)
 ![BiomeExtractorTileLead](https://github.com/435THz/BiomeExtractorsMod/assets/48797892/f016ed55-00bc-4ddd-9bd7-aaa4213a1d8f)  
-This is the lowest tier, made with 5 Iron or Lead, 12 Chains and an Extractinator at a Tinkerer's Workbench.  
+This is the lowest tier, made with 5 Iron or Lead, 12 Chains and an Extractinator at an Anvil.  
 It extracts items every 3 seconds at a 60% success rate.
 
 ### Demonic Extractor
