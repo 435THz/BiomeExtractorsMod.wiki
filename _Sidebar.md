@@ -2,4 +2,4 @@
 * [Home](https://github.com/435THz/BiomeExtractorsMod/wiki)
 * [Machines](https://github.com/435THz/BiomeExtractorsMod/wiki/Machines)
 * [Configs](https://github.com/435THz/BiomeExtractorsMod/wiki/Configs)
-* Loot Tables
+* [Loot Tables](https://github.com/435THz/BiomeExtractorsMod/wiki/Loot-Tables)
