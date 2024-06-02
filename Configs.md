@@ -1,10 +1,48 @@
 This mod offers a few customization options in regards to balancing, efficiency and utility. These settings are broken up in 3 sections: Extractors Settings, Client Settings and Compatibility.
 
-### Extraction Settings
-TODO
+## Extraction Settings
+This config page is split into 8 sections: one for general settings and then one for every tier.  
+Most of these settings are measured in frames. Those that are can be any number between 1 and 86400. Terraria runs at 60 FPS, which means that this maximum value is exactly 24 minutes.
+### General Settings
+**Biome Scan Rate**  
+This settings defines how often Extractors check what biome they're in. The default value is 3600, which corresponds to 60 seconds.  
 
-### Client Settings
-TODO
+### Tier specific Settings
+**Extraction Rate**  
+How often Extractors of this tier will try to generate something.
 
-### Compatibility
-TODO
+**Extraction Chance**  
+Every time Extractors of this tier try to generate something, they will have this percentage chance of actually generating anything.  
+Due to it being a probability value, this setting has a maximum value of 100.
+
+A version of these two settings exist for every tier. See the [Machines](https://github.com/435THz/BiomeExtractorsMod/wiki/Machines) page if you are interested in seeing every tier's exact default values.  
+Although none of the following rules are enforced by the mod, it is still recommended to keep the progression system intact: As the tier increases, the **Extraction Chance** should always either increase or stay the same, and, similarly, the **Extraction Rate** should always either decrease or stay the same.
+
+## Client Settings
+These settings are Client-side, which means they only affect the singular player that edits them.  
+They are boolean values, which means they act as switches: they can only be on or off.
+
+### Chat Settings
+**Print Hidden Pools**  
+If this is enabled, right clicking an Extractor will also give you the name of invisible pools like those containing only hardmode drops and such. These pools are not localized, as this setting exists only for debug purposes.  
+It is off by default.
+
+**Print Extraction Projection**  
+If this is enabled, right clicking an Extractor will also give you detailed informations about what can be obtained from it, as well as the chance of any one item being chosen and how much of it will be generated on average after one in-game day.  
+It is off by default.
+
+## Compatibility
+### Magic Storage
+This mod offers native compatibility with Magic Storage: Biome Extractors are able to store the items they generate inside of Magic Storage systems if they have an active Storage Configuration Interface adjacent to them. These settings dictate how the mod behaves when connected to Magic Storage.
+
+**Connect to Magic Storage**  
+This settings allows you to completely deactivate the Magic Storage compatibility if you so choose.
+It is on by default.
+
+**Maximum amount in Storage**  
+Biome Extractors connected to a Magic Storage system will stop generating a specific item if its amount in storage is equal to or greater than this value. This way the system doesn't fill up with junk!  
+Defaults to 9999, but it can be set to any positive value.
+
+**Maximum stacks in Storage**  
+Biome Extractors connected to a Magic Storage system will stop generating any specific item if the number of stacks occupied by it is equal to or greater than this value. This setting serves as a secondary rule for items with low stack limit, tools, weapons and equipment.  
+Defaults to 5, but it can be set to any positive value.
