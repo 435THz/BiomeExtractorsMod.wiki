@@ -9,4 +9,7 @@ Biome Extractors come in seven tiers. They all have their own extraction rate an
 
 Biome Extractors are upgraded by using them as material for the next tier. The first tier, however, uses an Extractinator as a base. It's for this exact reason that the mod also adds Extractinators in the Mechanic's shop.
 
-This mod is also compatible with Magic Storage, and will be able to insert items inside Magic Storage networks as long as they are adjacent to a Storage Configuration Interface. See the Configs page for more information.
+### Other features
+* Biome Extractors react to wire signals by turning on and off. You can see at a glance if an Extractor is inactive because its sprite will not be animated.
+* Right-clicking an Extractor will make a message containing the current state of the machine appear in your chat. If the machine is in one or more biomes it can extract items from, it will also say what those biomes are.
+* This mod is compatible with Magic Storage, and will be able to insert items inside Magic Storage networks as long as they are adjacent to a Storage Configuration Interface. See the Configs page for more information.
