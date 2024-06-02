@@ -1,5 +1,5 @@
 **Biome Extractors Mod wiki**
 * [Home](https://github.com/435THz/BiomeExtractorsMod/wiki)
 * [Machines](https://github.com/435THz/BiomeExtractorsMod/wiki/Machines)
-* Configs
+* [Configs](https://github.com/435THz/BiomeExtractorsMod/wiki/Configs)
 * Loot Tables
