@@ -1,5 +1,5 @@
 7 tiers of Biome Extractors exist, each one faster and able to extract more types of materials than the last.  
-Every machine comes pre-configured with the stats listed below, but they can be tweaked in the Mod Configuration menu. See the Config page for more informations.
+Every machine comes pre-configured with the stats listed below, but they can be tweaked in the Mod Configuration menu. See the [Config](https://github.com/435THz/BiomeExtractorsMod/wiki/Configs) page for more information.
 
 ### Biome Extractor
 ![BiomeExtractorTileBasic](https://github.com/435THz/BiomeExtractorsMod/assets/48797892/45bbcde4-4a25-47cb-82f2-e2e16e0bc972)
