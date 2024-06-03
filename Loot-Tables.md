@@ -1,5 +1,5 @@
 Here are listed all items that can be obained in the mod, the biome and minimum Etractor tier required, and other requisites.
-Most biomes are mutually exclusive with each other, but there are some groups that can be detected at the same time. These groups will be listed at the end of the loot table.
+Most biomes are mutually exclusive with each other, but there are some groups that can be detected at the same time. Generally speaking, any mini-biome will also count as whatever main biome it's in, and multiple evil biomes can be detected by the same machine if they all their requirements are met.
 
 <table>
     <thead>
@@ -92,21 +92,37 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         </tr>
         <tr><td>Lime Kelp</td></tr>
         <tr>
-            <td rowspan=4>Snow</td>
-            <td rowspan=4>Basic</td>
-            <td rowspan=4>None</td>
+            <td rowspan=2>Snow,<br>Ice</td>
+            <td rowspan=2>Basic</td>
+            <td rowspan=2>None</td>
             <td>Snow Block</td>
         </tr>
         <tr><td>Ice Block</td></tr>
-        <tr><td>Boreal Wood</td></tr>
+        <tr>
+            <td rowspan=2>Snow</td>
+            <td rowspan=2>Basic</td>
+            <td rowspan=2>Surface only</td>
+            <td>Boreal Wood</td>
+        </tr>
         <tr><td>Shiverthorn</td></tr>
         <tr>
-            <td rowspan=9>Desert</td>
-            <td rowspan=9>Basic</td>
-            <td rowspan=9>None</td>
+            <td rowspan=3>Ice</td>
+            <td rowspan=3>Basic</td>
+            <td rowspan=3>Underground only</td>
+            <td>Slush Block</td>
+        </tr>
+        <tr><td>Flinx Fur</td></tr>
+        <tr><td>Cyan Husk</td></tr>
+        <tr>
+            <td rowspan=15>Desert</td>
+            <td rowspan=14>Basic</td>
+            <td>None</td>
             <td>Sand Block</td>
         </tr>
-        <tr><td>Cactus</td></tr>
+        <tr>
+            <td rowspan=8>Surface only</td>
+            <td>Cactus</td>
+        </tr>
         <tr><td>Waterleaf</td></tr>
         <tr><td>Pink Prickly Pear</td></tr>
         <tr><td>Scorpion</td></tr>
@@ -115,27 +131,58 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         <tr><td>Black Dragonfly</td></tr>
         <tr><td>Orange Dragonfly</td></tr>
         <tr>
-            <td rowspan=11>Jungle</td>
-            <td rowspan=10>Basic</td>
-            <td rowspan=10>None</td>
+            <td rowspan=5>Underground only</td>
+            <td>Hardened Sand Block</td>
+        </tr>
+        <tr><td>Sandstone Block</td></tr>
+        <tr><td>Desert Fossil</td></tr>
+        <tr><td>Antlion Mandible</td></tr>
+        <tr><td>Amber</td></tr>
+        <tr>
+            <td>Steampunk</td>
+            <td>Hardmode<br>Underground only</td>
+            <td>Sturdy Fossil</td>
+        </tr>
+        <tr>
+            <td rowspan=16>Jungle</td>
+            <td rowspan=13>Basic</td>
+            <td rowspan=8>None</td>
             <td>Mud Block</td>
         </tr>
         <tr><td>Jungle Grass Seeds</td></tr>
         <tr><td>Rich Mahogany</td></tr>
-        <tr><td>Bamboo Block</td></tr>
         <tr><td>Moonglow</td></tr>
         <tr><td>Sky Blue Flower</td></tr>
-        <tr><td>Frog</td></tr>
         <tr><td>Grubby</td></tr>
         <tr><td>Sluggy</td></tr>
         <tr><td>Buggy</td></tr>
         <tr>
-            <td>Steampunk</td>
+            <td rowspan=2>Surface only</td>
+            <td>Bamboo Block</td>
+        </tr>
+        <tr><td>Frog</td></tr>
+        <tr>
+            <td rowspan=3>Underground only</td>
+            <td>Stinger</td>
+        </tr>
+        <tr><td>Vine</td></tr>
+        <tr><td>Violet Husk</td></tr>
+        <tr>
+            <td rowspan=2>Steampunk</td>
             <td>Hardmode</td>
             <td>Turtle Shell</td>
         </tr>
         <tr>
-            <td rowspan=4>Any Hallowed Biome</td>
+            <td>One Mechanical Boss defeated</td>
+            <td>Life Fruit</td>
+        </tr>
+        <tr>
+            <td>Cybernetic</td>
+            <td>All Mechanical Bosses defeated</td>
+            <td>Chlorophyte</td>
+        </tr>
+        <tr>
+            <td rowspan=4>Any Surface Hallow</td>
             <td rowspan=4>Steampunk</td>
             <td rowspan=3>Hardmode</td>
             <td>Pixie Dust</td>
@@ -183,20 +230,41 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         <tr><td>Boreal Wood</td></tr>
         <tr><td>Shiverthorn</td></tr>
         <tr>
-            <td rowspan=4>Glowing Mushroom</td>
-            <td rowspan=3>Basic</td>
-            <td rowspan=3>None</td>
-            <td>Mud Block</td>
+            <td rowspan=3>Any Underground Hallow</td>
+            <td rowspan=3>Steampunk</td>
+            <td rowspan=2>Hardmode</td>
+            <td>Soul of Light </td>
         </tr>
-        <tr><td>Mushroom Grass Seeds</td></tr>
-        <tr><td>Glowing Mushroom</td></tr>
+        <tr><td>Crystal Shard</td></tr>
         <tr>
-            <td>Steampunk</td>
-            <td>Hardmode</td>
-            <td>Truffle Worm</td>
+            <td>All Mechanical Bosses defeated</td>
+            <td>Hallowed Bar</td>
         </tr>
         <tr>
-            <td>Any Crimson Biome</td>
+            <td rowspan=2>Underground Hallow</td>
+            <td rowspan=2>Steampunk</td>
+            <td rowspan=2>Hardmode</td>
+            <td>Dirt Block</td>
+        </tr>
+        <tr><td>Pearlstone Block</td></tr>
+        <tr>
+            <td rowspan=4>Underground Hallowed Desert</td>
+            <td rowspan=4>Steampunk</td>
+            <td rowspan=4>Hardmode</td>
+            <td>Pearlsand Block</td>
+        </tr>
+        <tr><td>Hardened Pearlsand Block</td></tr>
+        <tr><td>Pearlsandstone Block</td></tr>
+        <tr><td>Light Shard</td></tr>
+        <tr>
+            <td rowspan=2>Hallowed Ice</td>
+            <td rowspan=2>Steampunk</td>
+            <td rowspan=2>Hardmode</td>
+            <td>Snow Block</td>
+        </tr>
+        <tr><td>Pink Ice Block</td></tr>
+        <tr>
+            <td>Any Surface Crimson</td>
             <td>Demonic</td>
             <td>None</td>
             <td>Vertebrae</td>
@@ -234,7 +302,47 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         <tr><td>Red Ice Block</td></tr>
         <tr><td>Boreal Wood</td></tr>
         <tr>
-            <td rowspan=3>Any Corrupt Biome</td>
+            <td rowspan=4>Any Underground Crimson</td>
+            <td rowspan=2>Demonic</td>
+            <td rowspan=2>None</td>
+            <td>Vertebrae</td>
+        </tr>
+        <tr><td>Crimtane Ore</td></tr>
+        <tr>
+            <td rowspan=2>Steampunk</td>
+            <td rowspan=2>Hardmode</td>
+            <td>Ichor</td>
+        </tr>
+        <tr><td>Soul of Night</td></tr>
+        <tr>
+            <td rowspan=2>Underground Crimson</td>
+            <td rowspan=2>Demonic</td>
+            <td rowspan=2>None</td>
+            <td>Dirt Block</td>
+        </tr>
+        <tr><td>Crimstone Block</td></tr>
+        <tr>
+            <td rowspan=4>Underground Crimson Desert</td>
+            <td rowspan=3>Demonic</td>
+            <td rowspan=3>None</td>
+            <td>Crimsand Block</td>
+        </tr>
+        <tr><td>Hardened Crimsand Block</td></tr>
+        <tr><td>Crimsandstone Block</td></tr>
+        <tr>
+            <td>Steampunk</td>
+            <td>Hardmode</td>
+            <td>Dark Shard</td>
+        </tr>
+        <tr>
+            <td rowspan=2>Crimson Ice</td>
+            <td rowspan=2>Basic</td>
+            <td rowspan=2>Hardmode</td>
+            <td>Snow Block</td>
+        </tr>
+        <tr><td>Red Ice Block</td></tr>
+        <tr>
+            <td rowspan=3>Any Surface Corruption</td>
             <td rowspan=2>Demonic</td>
             <td rowspan=2>None</td>
             <td>Rotten Chunk</td>
@@ -277,6 +385,60 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         </tr>
         <tr><td>Purple Ice Block</td></tr>
         <tr><td>Boreal Wood</td></tr>
+        <tr>
+            <td rowspan=5>Any Underground Corruption</td>
+            <td rowspan=3>Demonic</td>
+            <td rowspan=3>None</td>
+            <td>Rotten Chunk</td>
+        </tr>
+        <tr><td>Worm Tooth</td></tr>
+        <tr><td>Demonite Ore</td></tr>
+        <tr>
+            <td rowspan=2>Steampunk</td>
+            <td rowspan=2>Hardmode</td>
+            <td>Cursed Flame</td>
+        </tr>
+        <tr><td>Soul of Night</td></tr>
+        <tr>
+            <td rowspan=2>Underground Corruption</td>
+            <td rowspan=2>Demonic</td>
+            <td rowspan=2>None</td>
+            <td>Dirt Block</td>
+        </tr>
+        <tr><td>Ebonstone Block</td></tr>
+        <tr>
+            <td rowspan=4>Underground Corrupt Desert</td>
+            <td rowspan=3>Demonic</td>
+            <td rowspan=3>None</td>
+            <td>Ebonsand Block</td>
+        </tr>
+        <tr><td>Hardened Ebonsand Block</td></tr>
+        <tr><td>Ebonsandstone Block</td></tr>
+        <tr>
+            <td>Steampunk</td>
+            <td>Hardmode</td>
+            <td>Dark Shard</td>
+        </tr>
+        <tr>
+            <td rowspan=2>Corrupt Ice</td>
+            <td rowspan=2>Basic</td>
+            <td rowspan=2>Hardmode</td>
+            <td>Snow Block</td>
+        </tr>
+        <tr><td>Purple Ice Block</td></tr>
+        <tr>
+            <td rowspan=4>Glowing Mushroom</td>
+            <td rowspan=3>Basic</td>
+            <td rowspan=3>None</td>
+            <td>Mud Block</td>
+        </tr>
+        <tr><td>Mushroom Grass Seeds</td></tr>
+        <tr><td>Glowing Mushroom</td></tr>
+        <tr>
+            <td>Steampunk</td>
+            <td>Hardmode<br>Caverns only</td>
+            <td>Truffle Worm</td>
+        </tr>
         <tr>
             <td rowspan=3>Graveyard</td>
             <td rowspan=3>Basic</td>
@@ -322,11 +484,13 @@ Most biomes are mutually exclusive with each other, but there are some groups th
             <td>Spider Fang</td>
         </tr>
         <tr>
-            <td>TODO</td>
-            <td>TODO</td>
-            <td>TODO</td>
-            <td>TODO</td>
+            <td rowspan=3>Hive</td>
+            <td rowspan=3>Basic</td>
+            <td rowspan=3>100 or more tiles of honey<br>Have unsafe Hive walls behind the machine</td>
+            <td>Hive</td>
         </tr>
+        <tr><td>Honey Block</td></tr>
+        <tr><td>Bottled Honey</td></tr>
         <tr>
             <td rowspan=7>Dungeon</td>
             <td rowspan=6>Demonic</td>
@@ -348,13 +512,13 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         <tr><td>Bone</td></tr>
         <tr><td>Golden Key</td></tr>
         <tr>
-            <td rowspan>Cyber</td>
+            <td rowspan>Cybernetic</td>
             <td>Plantera defeated<br>Below the Surface layer<br>Have any unsafe Dungeon walls behind the machine</td>
             <td>Ectoplasm</td>
         </tr>
         <tr>
             <td rowspan=4>Temple</td>
-            <td rowspan=4>Cyber</td>
+            <td rowspan=4>Cybernetic</td>
             <td rowspan=4>Golem defeated<br>Have unsafe Temple walls behind the machine</td>
             <td>Lihzahrd Brick</td>
         </tr>
