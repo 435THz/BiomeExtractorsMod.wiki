@@ -183,7 +183,6 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         <tr><td>Boreal Wood</td></tr>
         <tr><td>Shiverthorn</td></tr>
         <tr>
-        <tr>
             <td rowspan=4>Glowing Mushroom</td>
             <td rowspan=3>Basic</td>
             <td rowspan=3>None</td>
@@ -197,12 +196,137 @@ Most biomes are mutually exclusive with each other, but there are some groups th
             <td>Truffle Worm</td>
         </tr>
         <tr>
+            <td>Any Crimson Biome</td>
+            <td>Demonic</td>
+            <td>None</td>
+            <td>Vertebrae</td>
+        </tr>
+        <tr>
+            <td rowspan=7>Crimson</td>
+            <td rowspan=7>Demonic</td>
+            <td rowspan=7>None</td>
+            <td>Dirt Block</td>
+        </tr>
+        <tr><td>Crimstone Block</td></tr>
+        <tr><td>Mud Block</td></tr>
+        <tr><td>Shadewood</td></tr>
+        <tr><td>Crimson Seeds</td></tr>
+        <tr><td>Vicious Mushroom</td></tr>
+        <tr><td>Deathweed</td></tr>
+        <tr>
+            <td rowspan=3>Crimson Desert</td>
+            <td rowspan=2>Demonic</td>
+            <td rowspan=2>None</td>
+            <td>Crimsand Block</td>
+        </tr>
+        <tr><td>Cactus</td></tr>
+        <tr>
+            <td>Steampunk</td>
+            <td>Hardmode</td>
+            <td>Dark Shard</td>
+        </tr>
+        <tr>
+            <td rowspan=3>Crimson Snow</td>
+            <td rowspan=3>Steampunk</td>
+            <td rowspan=3>Hardmode</td>
+            <td>Snow Block</td>
+        </tr>
+        <tr><td>Red Ice Block</td></tr>
+        <tr><td>Boreal Wood</td></tr>
+        <tr>
+            <td rowspan=3>Any Corrupt Biome</td>
+            <td rowspan=2>Demonic</td>
+            <td rowspan=2>None</td>
+            <td>Rotten Chunk</td>
+        </tr>
+        <tr><td>Worm Tooth</td></tr>
+        <tr>
+            <td>Steampunk</td>
+            <td>Hardmode</td>
+            <td>Cursed Flame</td>
+        </tr>
+        <tr>
+            <td rowspan=7>Corruption</td>
+            <td rowspan=7>Demonic</td>
+            <td rowspan=7>None</td>
+            <td>Dirt Block</td>
+        </tr>
+        <tr><td>Ebonstone Block</td></tr>
+        <tr><td>Mud Block</td></tr>
+        <tr><td>Ebonwood</td></tr>
+        <tr><td>Corrupt Seeds</td></tr>
+        <tr><td>Vile Mushroom</td></tr>
+        <tr><td>Deathweed</td></tr>
+        <tr>
+            <td rowspan=3>Corrupt Desert</td>
+            <td rowspan=2>Demonic</td>
+            <td rowspan=2>None</td>
+            <td>Ebonsand Block</td>
+        </tr>
+        <tr><td>Cactus</td></tr>
+        <tr>
+            <td>Steampunk</td>
+            <td>Hardmode</td>
+            <td>Dark Shard</td>
+        </tr>
+        <tr>
+            <td rowspan=3>Corrupt Snow</td>
+            <td rowspan=3>Steampunk</td>
+            <td rowspan=3>Hardmode</td>
+            <td>Snow Block</td>
+        </tr>
+        <tr><td>Purple Ice Block</td></tr>
+        <tr><td>Boreal Wood</td></tr>
+        <tr>
+            <td rowspan=3>Graveyard</td>
+            <td rowspan=3>Basic</td>
+            <td rowspan=3>None</td>
+            <td>Lens</td>
+        </tr>
+        <tr><td>Mouse</td></tr>
+        <tr><td>Maggot</td></tr>
+        <tr>
+            <td rowspan=7>Aether</td>
+            <td rowspan=7>Demonic</td>
+            <td rowspan=7>None</td>
+            <td>Amethyst</td>
+        </tr>
+        <tr><td>Topaz</td></tr>
+        <tr><td>Sapphire</td></tr>
+        <tr><td>Emerald</td></tr>
+        <tr><td>Ruby</td></tr>
+        <tr><td>Diamond</td></tr>
+        <tr><td>Faeling</td></tr>
+        <tr>
+            <td>Marble</td>
+            <td>Basic</td>
+            <td>Have unsafe Marble walls behind the machine</td>
+            <td>Marble Block</td>
+        </tr>
+        <tr>
+            <td rowspan=2>Granite</td>
+            <td rowspan=2>Basic</td>
+            <td rowspan=2>Have unsafe Granite walls behind the machine</td>
+            <td>Granite Block</td>
+        </tr>
+        <tr><td>Geode</td></tr>
+        <tr>
+            <td rowspan=2>Spider Nest</td>
+            <td>Basic</td>
+            <td>Have unsafe Spider Nest walls behind the machine</td>
+            <td>Cobweb</td>
+        </tr>
+        <tr>
+            <td>Infernal</td>
+            <td>Hardmode<br>Have unsafe Spider Nest walls behind the machine</td>
+            <td>Spider Fang</td>
+        </tr>
+        <tr>
             <td>TODO</td>
             <td>TODO</td>
             <td>TODO</td>
             <td>TODO</td>
         </tr>
-        <tr>
         <tr>
             <td rowspan=7>Dungeon</td>
             <td rowspan=6>Demonic</td>
