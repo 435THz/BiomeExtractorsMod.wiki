@@ -22,13 +22,9 @@ Although none of the following rules are enforced by the mod, it is still recomm
 These settings are Client-side, which means they only affect the singular player that edits them.  
 They are boolean values, which means they act as switches: they can only be on or off.
 
-### Chat Settings
+### UI Settings
 **Print Hidden Pools**  
-If this is enabled, right clicking an Extractor will also give you the name of invisible pools like those containing only hardmode drops and such. These pools are not localized, as this setting exists only for debug purposes.  
-It is off by default.
-
-**Print Extraction Projection**  
-If this is enabled, right clicking an Extractor will also give you detailed informations about what can be obtained from it, as well as the chance of any one item being chosen and how much of it will be generated on average after one in-game day.  
+If this is enabled, an Extractor's GUI will also list invisible pools like those containing only hardmode drops and such. These pools are not localized, as this setting exists only for debug purposes.  
 It is off by default.
 
 ## Compatibility
