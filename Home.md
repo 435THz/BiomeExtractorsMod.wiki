@@ -7,9 +7,9 @@ This mod adds a new type of furniture called “Biome Extractor” to the game. 
 
 Biome Extractors come in seven tiers. They all have their own extraction rate and success chance, and more powerful extractors are often able to extract more advanced items than the weaker ones.
 
-Biome Extractors are upgraded by using them as material for the next tier. The first tier, however, uses an Extractinator as a base. It's for this exact reason that the mod also adds Extractinators in the Mechanic's shop.
+Biome Extractors are upgraded by using them as material for the next tier. The first tier, however, uses an Extractinator as a base. It's for this exact reason that the mod also adds Extractinators to the Mechanic's shop.
 
 ### Other features
 * Biome Extractors react to wire signals by turning on and off. You can see at a glance if an Extractor is inactive because its sprite will not be animated.
-* Right-clicking an Extractor will make a message containing the current state of the machine appear in your chat. If the machine is in one or more biomes it can extract items from, it will also say what those biomes are.
+* Right-clicking an Extractor will open a GUI that contains the current state of the machine. If the machine is in one or more biomes it can extract items from, it will also say what those biomes are and show what it's extracting from them.
 * This mod is compatible with Magic Storage, and will be able to insert items inside Magic Storage networks as long as they are adjacent to a Storage Configuration Interface. See the [Config](https://github.com/435THz/BiomeExtractorsMod/wiki/Configs#compatibility) page for more information.
