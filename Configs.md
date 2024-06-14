@@ -24,8 +24,8 @@ They are boolean values, which means they act as switches: they can only be on o
 
 ### UI Settings
 **Print Hidden Pools**  
-A feature of the Ehe Extractor UI is that it can be dragged around the screen and, if this setting is enabled, it will also reappear in the same place it was when it was last closed. It will be reset to it original position otherwise.
-It is on by default.
+A feature of the Extractor UI is that it can be dragged around the screen. If this setting is enabled, it will also remember where it was when it was last closed and reappear in the same place the next time you open it. It will be reset to it original position otherwise.
+It is off by default.
 
 **Print Hidden Pools**  
 If this is enabled, an Extractor's GUI will also list invisible pools like those containing only hardmode drops and such. These pools are not localized, as this setting exists only for debug purposes.  
