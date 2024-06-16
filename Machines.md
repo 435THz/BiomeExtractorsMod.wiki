@@ -22,7 +22,7 @@ It extracts items every 3 seconds at an 85% success rate.
 ![BiomeExtracoTileAdamantite](https://github.com/435THz/BiomeExtractorsMod/assets/48797892/35aa06ad-7371-44ee-b636-518e440276d2)
 ![BiomeExtracoTileTitanium](https://github.com/435THz/BiomeExtractorsMod/assets/48797892/d3aa6b76-e95c-42ff-a172-555d6e965f30)  
 This is the first hardmode tier, made with 5 Adamantite or Titanium, 12 Cogs and an Infernal Extractor at an Hardmode Anvil.  
-It extracts items every 2 second5 at a 90% success rate.
+It extracts items every 2 seconds at a 90% success rate.
 
 ### Cybernetic Extractor
 ![BiomeExtractorTileCyber](https://github.com/435THz/BiomeExtractorsMod/assets/48797892/5c577768-2838-4da5-938e-d4151e58f5e7)  
