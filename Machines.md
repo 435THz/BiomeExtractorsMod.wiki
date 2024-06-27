@@ -10,7 +10,7 @@ It extracts items every 5 seconds at a 60% success rate.
 ### Demonic Extractor
 ![BiomeExtractorTileDemonic](https://github.com/435THz/BiomeExtractorsMod/assets/48797892/2b4c4f85-f2e5-47a6-8e79-f2052e8779e2)
 ![BiomeExtractorTileCrimson](https://github.com/435THz/BiomeExtractorsMod/assets/48797892/c6b8a07a-be03-4cc4-87d1-ed1560285448)  
-This is the second tier, made with either 5 Demonite Bars and 12 Shadow Scale or 5 Crimtane Bars and 12 Tissue Samples, plus any basic Biome Extractor, at a Tinkerer's Workbench.  
+This is the second tier, made with either 5 Demonite Bars and 12 Vile Powder or 5 Crimtane Bars and 12 Vicious Powder, plus any basic Biome Extractor, at a Tinkerer's Workbench.  
 It extracts items every 4 seconds at a 75% success rate.
 
 ### Infernal Extractor
