@@ -4,6 +4,10 @@ This mod offers a few customization options in regards to balancing, efficiency 
 This config page is split into 8 sections: one for general settings and then one for every tier.  
 Most of these settings are measured in frames. Those that are can be any number between 1 and 86400. Terraria runs at 60 FPS, which means that this maximum value is exactly 24 minutes.
 ### General Settings
+**Show Transfer Animation**  
+If this setting is active, every time an Extractor generates an item, the game will show that item going inside the output chest, just like the Quick Stack animation would. Turn this off if you start having performance issues because of it.  
+It is on by default.
+
 **Biome Scan Rate**  
 This settings defines how often Extractors check what biome they're in. The default value is 3600, which corresponds to 60 seconds.  
 
