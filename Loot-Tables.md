@@ -495,15 +495,15 @@ Most biomes are mutually exclusive with each other, but there are some groups th
             <td rowspan=7>Dungeon</td>
             <td rowspan=6>Demonic</td>
             <td>Below the Surface layer<br>Have unsafe Pink Dungeon walls behind the machine</td>
-            <td>Ancient Pink Brick</td>
+            <td>Pink Brick</td>
         </tr>
         <tr>
             <td>Below the Surface layer<br>Have unsafe Green Dungeon walls behind the machine</td>
-            <td>Ancient Green Brick</td>
+            <td>Green Brick</td>
         </tr>
         <tr>
             <td>Below the Surface layer<br>Have unsafe Blue Dungeon walls behind the machine</td>
-            <td>Ancient Blue Brick</td>
+            <td>Blue Brick</td>
         </tr>
         <tr>
             <td rowspan=3>Below the Surface layer<br>Have any unsafe Dungeon walls behind the machine</td>
