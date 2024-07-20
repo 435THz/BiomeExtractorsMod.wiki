@@ -282,21 +282,16 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         <tr><td>Vicious Mushroom</td></tr>
         <tr><td>Deathweed</td></tr>
         <tr>
-            <td rowspan=3>Crimson Desert</td>
+            <td rowspan=2>Crimson Desert</td>
             <td rowspan=2>Demonic</td>
             <td rowspan=2>None</td>
             <td>Crimsand Block</td>
         </tr>
         <tr><td>Cactus</td></tr>
         <tr>
-            <td>Steampunk</td>
-            <td>Hardmode</td>
-            <td>Dark Shard</td>
-        </tr>
-        <tr>
             <td rowspan=3>Crimson Snow</td>
-            <td rowspan=3>Steampunk</td>
-            <td rowspan=3>Hardmode</td>
+            <td rowspan=3>Demonic</td>
+            <td rowspan=3>None</td>
             <td>Snow Block</td>
         </tr>
         <tr><td>Red Ice Block</td></tr>
