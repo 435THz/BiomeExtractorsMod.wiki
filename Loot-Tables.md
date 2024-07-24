@@ -12,8 +12,8 @@ Most biomes are mutually exclusive with each other, but there are some groups th
     </thead>
     <tbody>
         <tr>
-            <td rowspan=27>Forest</td>
-            <td rowspan=27>Basic</td>
+            <td rowspan=28>Forest</td>
+            <td rowspan=28>Basic</td>
             <td rowspan=27>None</td>
             <td>Dirt Block</td>
         </tr>
@@ -43,6 +43,10 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         <tr><td>Firefly</td></tr>
         <tr><td>Worm</td></tr>
         <tr><td>Stinkbug</td></tr>
+        <tr>
+            <td>Be near a Pylon</td>
+            <td>Ladybug</td>
+        </tr>
         <tr>
             <td rowspan=28>Underground,<br>Caverns</td>
             <td rowspan=20>Basic</td>
