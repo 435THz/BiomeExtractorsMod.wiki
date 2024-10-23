@@ -493,19 +493,19 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         <tr>
             <td rowspan=7>Dungeon</td>
             <td rowspan=6>Demonic</td>
-            <td>Below the Surface layer<br>Have unsafe Pink Dungeon walls behind the machine</td>
+            <td>Skeletron defeated<br>Below the Surface layer<br>Have unsafe Pink Dungeon walls behind the machine</td>
             <td>Pink Brick</td>
         </tr>
         <tr>
-            <td>Below the Surface layer<br>Have unsafe Green Dungeon walls behind the machine</td>
+            <td>Skeletron defeated<br>Below the Surface layer<br>Have unsafe Green Dungeon walls behind the machine</td>
             <td>Green Brick</td>
         </tr>
         <tr>
-            <td>Below the Surface layer<br>Have unsafe Blue Dungeon walls behind the machine</td>
+            <td>Skeletron defeated<br>Below the Surface layer<br>Have unsafe Blue Dungeon walls behind the machine</td>
             <td>Blue Brick</td>
         </tr>
         <tr>
-            <td rowspan=3>Below the Surface layer<br>Have any unsafe Dungeon walls behind the machine</td>
+            <td rowspan=3>Skeletron defeated<br>Below the Surface layer<br>Have any unsafe Dungeon walls behind the machine</td>
             <td>Spike</td>
         </tr>
         <tr><td>Bone</td></tr>
