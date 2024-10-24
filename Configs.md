@@ -4,6 +4,13 @@ This mod offers a few customization options in regards to balancing, efficiency 
 This config page is split into 8 sections: one for general settings and then one for every tier.  
 Most of these settings are measured in frames. Those that are can be any number between 1 and 86400. Terraria runs at 60 FPS, which means that this maximum value is exactly 24 minutes.
 ### General Settings
+**Follow Day Rate**  
+This setting allows extractors to accelerate their work when the day speed increases, like when sleeping on a bed.  
+Defaults to REDUCED.  
+YES - Extractors will accelerate with the day speed, extracting more than once per frame if necessary.  
+REDUCED - Extractors will accelerate with the day speed, but it will never extract more than once per frame.  
+NO - Extractors will not accelerate with the day speed.
+
 **Show Transfer Animation**  
 If this setting is active, every time an Extractor generates an item, the game will show that item going inside the output chest, just like the Quick Stack animation would. Turn this off if you start having performance issues because of it.  
 It is on by default.
