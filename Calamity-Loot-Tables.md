@@ -189,7 +189,7 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         <tr>
             <td rowspan=20>Jungle</td>
             <td rowspan=14>Basic</td>
-            <td rowspan=8>None</td>
+            <td rowspan=9>None</td>
             <td>Mud Block</td>
         </tr>
         <tr><td>Jungle Grass Seeds</td></tr>
