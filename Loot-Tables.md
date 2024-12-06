@@ -177,12 +177,12 @@ Most biomes are mutually exclusive with each other, but there are some groups th
             <td>Turtle Shell</td>
         </tr>
         <tr>
-            <td>One Mechanical Boss defeated</td>
+            <td>Underground only<br>One Mechanical Boss defeated</td>
             <td>Life Fruit</td>
         </tr>
         <tr>
             <td>Cybernetic</td>
-            <td>All Mechanical Bosses defeated</td>
+            <td>Underground only<br>All Mechanical Bosses defeated</td>
             <td>Chlorophyte</td>
         </tr>
         <tr>
@@ -286,12 +286,17 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         <tr><td>Vicious Mushroom</td></tr>
         <tr><td>Deathweed</td></tr>
         <tr>
-            <td rowspan=2>Crimson Desert</td>
+            <td rowspan=3>Crimson Desert</td>
             <td rowspan=2>Demonic</td>
             <td rowspan=2>None</td>
             <td>Crimsand Block</td>
         </tr>
         <tr><td>Cactus</td></tr>
+        <tr>
+            <td rowspan>Steampunk</td>
+            <td rowspan>Hardmode</td>
+            <td>Dark Shard</td>
+        </tr>
         <tr>
             <td rowspan=3>Crimson Snow</td>
             <td rowspan=3>Demonic</td>
