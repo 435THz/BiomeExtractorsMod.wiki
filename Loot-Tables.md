@@ -1,5 +1,6 @@
 Here are listed all items that can be obained in the mod, the biome and minimum Extractor tier required, and other requisites.
 Most biomes are mutually exclusive with each other, but there are some groups that can be detected at the same time. Generally speaking, any mini-biome will also count as whatever main biome it's in, and multiple evil biomes can be detected by the same machine if all of their requirements are met at the same time.
+If you're looking for Calamity items or biomes, you can find them [here](https://github.com/435THz/BiomeExtractorsMod/wiki/Calamity-Loot-Tables).
 
 <table>
     <thead>
