@@ -43,17 +43,17 @@ It extracts items every 1.25 seconds at a 100% success rate.
 These machines are special, and are only loaded if the Calamity Mod is installed. Four of them re built specifically for the Abyss, since using anything else in that hostile of an environment would not work.
 
 ### Spectral Extractor
-![SpectralMachineTile_Full](https://github.com/user-attachments/assets/2861d909-3255-4237-b606-4570b34de545)
+![SpectralMachineTile_Full](https://github.com/user-attachments/assets/2861d909-3255-4237-b606-4570b34de545)  
 This is the first Calamity, post-Moon Lord tier. Its Upgrade Kit is made with 5 Bloodstone Core and 12 Reaper Teeth at an Ancient Manipulator.  
 It extracts items every 1.167 seconds at a 100% success rate.
 
 ### Auric Extractor
-![AuricMachineTile](https://github.com/user-attachments/assets/f1dd8402-7b3b-4565-b1a3-ea8235432787)
+![AuricMachineTile](https://github.com/user-attachments/assets/f1dd8402-7b3b-4565-b1a3-ea8235432787)  
 This is the second Calamity, post-Moon Lord tier. Its Upgrade Kit is made with 5 Auric Bar, 10 Ascendant Spirit Essence and 2 Galactica Singularity at a Cosmic Anvil.  
 It extracts items every 1.083 seconds at a 100% success rate.
 
 ### Exo Extractor
-![Exo](https://github.com/user-attachments/assets/9a4c0642-f0f5-4872-95bc-f8b89e127ea4)
+![Exo](https://github.com/user-attachments/assets/9a4c0642-f0f5-4872-95bc-f8b89e127ea4)  
 This is the last Calamity tier. Its Upgrade Kit is made with 5 Exo Prisms, a Voltage Regulation System, a Long Ranged Sensor Array and an Auric Quantum Cooling Cell at a Draedon's Forge.  
 It extracts items every second at a 100% success rate.
 
