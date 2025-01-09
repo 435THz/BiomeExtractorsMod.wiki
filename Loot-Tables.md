@@ -119,13 +119,13 @@ If you're looking for Calamity items or biomes, you can find them [here](https:/
         <tr><td>Flinx Fur</td></tr>
         <tr><td>Cyan Husk</td></tr>
         <tr>
-            <td rowspan=15>Desert</td>
-            <td rowspan=14>Basic</td>
+            <td rowspan=16>Desert</td>
+            <td rowspan=15>Basic</td>
             <td>None</td>
             <td>Sand Block</td>
         </tr>
         <tr>
-            <td rowspan=8>Surface only</td>
+            <td rowspan=9>Surface only</td>
             <td>Cactus</td>
         </tr>
         <tr><td>Waterleaf</td></tr>
@@ -135,6 +135,7 @@ If you're looking for Calamity items or biomes, you can find them [here](https:/
         <tr><td>Yellow Dragonfly</td></tr>
         <tr><td>Black Dragonfly</td></tr>
         <tr><td>Orange Dragonfly</td></tr>
+        <tr><td>Oyster</td></tr>
         <tr>
             <td rowspan=5>Underground only</td>
             <td>Hardened Sand Block</td>
