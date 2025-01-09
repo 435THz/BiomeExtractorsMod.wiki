@@ -142,13 +142,13 @@ Most biomes are mutually exclusive with each other, but there are some groups th
             <td>Cryonic Ore</td>
         </tr>
         <tr>
-            <td rowspan=16>Desert</td>
-            <td rowspan=15>Basic</td>
+            <td rowspan=17>Desert</td>
+            <td rowspan=16>Basic</td>
             <td>None</td>
             <td>Sand Block</td>
         </tr>
         <tr>
-            <td rowspan=8>Surface only</td>
+            <td rowspan=9>Surface only</td>
             <td>Cactus</td>
         </tr>
         <tr><td>Waterleaf</td></tr>
@@ -158,6 +158,7 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         <tr><td>Yellow Dragonfly</td></tr>
         <tr><td>Black Dragonfly</td></tr>
         <tr><td>Orange Dragonfly</td></tr>
+        <tr><td>Oyster</td></tr>
         <tr>
             <td rowspan=6>Underground only</td>
             <td>Hardened Sand Block</td>
@@ -236,17 +237,13 @@ Most biomes are mutually exclusive with each other, but there are some groups th
             <td>Uelibloom Ore</td>
         </tr>
         <tr>
-            <td rowspan=5>Any Surface Hallow</td>
-            <td rowspan=4>Steampunk</td>
+            <td rowspan=4>Any Surface Hallow</td>
+            <td rowspan=3>Steampunk</td>
             <td rowspan=3>Hardmode</td>
             <td>Pixie Dust</td>
         </tr>
         <tr><td>Unicorn Horn</td></tr>
         <tr><td>Rainbow Brick</td></tr>
-        <tr>
-            <td>All Mechanical Bosses defeated</td>
-            <td>Hallowed Bar</td>
-        </tr>
         <tr>
             <td>Ethereal</td>
             <td>Moon Lord defeated</td>
@@ -296,8 +293,8 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         </tr>
         <tr><td>Crystal Shard</td></tr>
         <tr>
-            <td>All Mechanical Bosses defeated</td>
-            <td>Hallowed Bar</td>
+            <td>All Mechanical Bosses defeated<br>Caverns only</td>
+            <td>Hallowed Ore</td>
         </tr>
         <tr>
             <td rowspan=2>Underground Hallow</td>
@@ -587,7 +584,12 @@ Most biomes are mutually exclusive with each other, but there are some groups th
             <td>Blood Orb</td>
         </tr>
         <tr>
-            <td>Forest Graveyard</td>
+            <td rowspan=2>Forest Graveyard</td>
+            <td>Steampunk</td>
+            <td>Calamitas Clone defeated</td>
+            <td>Solar Veil</td>
+        </tr>
+        <tr>
             <td>Spectral</td>
             <td>Devourer of Gods defeated</td>
             <td>Darksun Fragment</td>
