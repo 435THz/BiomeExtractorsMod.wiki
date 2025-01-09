@@ -36,7 +36,7 @@ It extracts items every 1.5 seconds at a 97% success rate.
 
 ### Ethereal Extractor
 ![BiomeExtractorTileEthereal](https://github.com/435THz/BiomeExtractorsMod/assets/48797892/915453ee-28ae-44a7-b002-5fc98a3a390f)  
-This is the final vanilla tier. Its Upgrade Kit is only obtainable by shimmering a Lunar Upgrade Kit after the Moon Lord has been defeated.  
+This is the final vanilla tier. Its Upgrade Kit is made with 5 Liminite Bars, 24 Crystal Shards and a Galaxy Pearl at an Ancient Manipulator.
 It extracts items every 1.25 seconds at a 100% success rate.
 
 ## Calamity Machines
