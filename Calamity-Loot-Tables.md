@@ -883,7 +883,7 @@ Most biomes are mutually exclusive with each other, but there are some groups th
             <td>Unholy Essence</td>
         </tr>
         <tr>
-            <td rowspan=7>Brimstone Crags</td>
+            <td rowspan=8>Brimstone Crags</td>
             <td rowspan=5>Infernal</td>
             <td rowspan=4>None</td>
             <td>Brimstone Slag</td>
@@ -904,6 +904,11 @@ Most biomes are mutually exclusive with each other, but there are some groups th
             <td>Ethereal</td>
             <td>Post Providence</td>
             <td>Bloodstone</td>
+        </tr>
+        <tr>
+            <td>Exo</td>
+            <td>Supreme Witch Calamitas defeated</td>
+            <td>Ashes of Annihilation</td>
         </tr>
         <tr>
             <td>Meteorite</td>
