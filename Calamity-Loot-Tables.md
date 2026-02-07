@@ -188,9 +188,9 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         <tr><td>Baby Ghost Bell</td></tr>
         <tr><td>Sea Minnow</td></tr>
         <tr>
-            <td rowspan=20>Jungle</td>
-            <td rowspan=14>Basic</td>
-            <td rowspan=9>None</td>
+            <td rowspan=18>Jungle</td>
+            <td rowspan=13>Basic</td>
+            <td rowspan=8>None</td>
             <td>Mud Block</td>
         </tr>
         <tr><td>Jungle Grass Seeds</td></tr>
@@ -200,7 +200,6 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         <tr><td>Grubby</td></tr>
         <tr><td>Sluggy</td></tr>
         <tr><td>Buggy</td></tr>
-        <tr><td>Murky Paste</td></tr>
         <tr>
             <td rowspan=2>Surface only</td>
             <td>Bamboo Block</td>
@@ -213,11 +212,10 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         <tr><td>Vine</td></tr>
         <tr><td>Violet Husk</td></tr>
         <tr>
-            <td rowspan=3>Steampunk</td>
-            <td rowspan=2>Hardmode</td>
+            <td rowspan=2>Steampunk</td>
+            <td>Hardmode</td>
             <td>Turtle Shell</td>
         </tr>
-        <tr><td>Trapper Bulb</td></tr>
         <tr>
             <td>Underground only<br>One Mechanical Boss defeated</td>
             <td>Life Fruit</td>
@@ -858,9 +856,9 @@ Most biomes are mutually exclusive with each other, but there are some groups th
             <td>Exo Prism</td>
         </tr>
         <tr>
-            <td rowspan=12>Underworld</td>
-            <td rowspan=10>Infernal</td>
-            <td rowspan=10>None</td>
+            <td rowspan=11>Underworld</td>
+            <td rowspan=9>Infernal</td>
+            <td rowspan=9>None</td>
             <td>Ash Block</td>
         </tr>
         <tr><td>Hellstone</td></tr>
@@ -871,7 +869,6 @@ Most biomes are mutually exclusive with each other, but there are some groups th
         <tr><td>Hell Butterfly</td></tr>
         <tr><td>Lavafly</td></tr>
         <tr><td>Magma Snail</td></tr>
-        <tr><td>Demonic Bone Ash</td></tr>
         <tr>
             <td>Steampunk</td>
             <td>Hardmode</td>
