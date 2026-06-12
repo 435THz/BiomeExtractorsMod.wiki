@@ -40,7 +40,7 @@ This is the final vanilla tier. Its Upgrade Kit is made with 5 Liminite Bars, 24
 It extracts items every 1.25 seconds at a 100% success rate.
 
 ## Calamity Machines
-These machines are special, and are only loaded if the Calamity Mod is installed. Four of them re built specifically for the Abyss, since using anything else in that hostile of an environment would not work.
+These machines are special, and are only loaded if the Calamity Mod is installed. Four of them are built specifically for the Abyss, since using anything else in that hostile of an environment would not work.
 
 ### Spectral Extractor
 ![SpectralMachineTile_Full](https://github.com/user-attachments/assets/2861d909-3255-4237-b606-4570b34de545)  
@@ -49,7 +49,7 @@ It extracts items every 1.167 seconds at a 100% success rate.
 
 ### Auric Extractor
 ![AuricMachineTile](https://github.com/user-attachments/assets/f1dd8402-7b3b-4565-b1a3-ea8235432787)  
-This is the second Calamity, post-Moon Lord tier. Its Upgrade Kit is made with 5 Auric Bar, 10 Ascendant Spirit Essence and 2 Galactica Singularity at a Cosmic Anvil.  
+This is the second Calamity, post-Moon Lord tier. Its Upgrade Kit is made with 5 Auric Bar and 12 Ascendant Spirit Essence at a Cosmic Anvil.  
 It extracts items every 1.083 seconds at a 100% success rate.
 
 ### Exo Extractor
